@@ -1,8 +1,7 @@
 <<<<<<< HEAD
 <div align="center">
 
-# 🇸🇦 Arabic Sentiment Analysis
-
+# 🇾🇪 Arabic Sentiment Analysis
 ![CI](https://github.com/salehA13/arabic-sentiment-analysis/actions/workflows/ci.yml/badge.svg)
 
 **Deep learning pipeline for Arabic text sentiment classification using fine-tuned AraBERT**
