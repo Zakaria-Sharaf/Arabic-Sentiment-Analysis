@@ -346,11 +346,11 @@ this environment). The pipeline applied at both training and inference is:
 
 ---
 
+">
 <div align="center">
 
-### Built by [زكريا](https://github.com/Zakaria10N)
-
-*If you found this useful, consider giving it a ⭐*
+### Project maintained by Zakaria Sharaf
+### AI Assistant: ChatGPT 🤖
 
 </div>
 =======
