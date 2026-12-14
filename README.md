@@ -348,7 +348,7 @@ this environment). The pipeline applied at both training and inference is:
 
 <div align="center">
 
-### Built by [Saleh Almansour](https://github.com/salehA13)
+### Built by [زكريا](https://github.com/Zakaria10N)
 
 *If you found this useful, consider giving it a ⭐*
 
